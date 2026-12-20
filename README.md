@@ -2,7 +2,7 @@
 
 Página "Hello World!" em Deno: um único arquivo, `test.jsx`, que sobe um servidor HTTP com `serve` da biblioteca
 padrão do Deno (std 0.177.0) e devolve uma página feita com JSX pelo [htm](https://deno.land/x/htm@0.0.10) e
-estilizada com UnoCSS. O texto e o rodapé ("Powered by Deno Deploy") são os do exemplo inicial do Deno Deploy.
+estilizada com UnoCSS, com o título "Hello World!" e o rodapé "Powered by Deno Deploy".
 
 ## Recap (2023)
 
